@@ -1,0 +1,459 @@
+/* ===================================
+        REGISTER SECTION
+=================================== */
+
+.register-section{
+
+    min-height:100vh;
+
+    padding:120px 20px;
+
+    background:
+    linear-gradient(rgba(10,37,64,.9),
+    rgba(10,37,64,.9)),
+    url('../images/musem\ img\ \(1\).webp');
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+}
+
+.register-container{
+
+    max-width:1200px;
+
+    width:100%;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+}
+
+
+/* ===================================
+        LEFT CONTENT
+=================================== */
+
+.register-info{
+
+    color:#fff;
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    color:#2563EB;
+
+    letter-spacing:4px;
+
+    text-transform:uppercase;
+
+    margin-bottom:20px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+}
+
+.register-info h1{
+
+    font-size:clamp(2.8rem,5vw,4.8rem);
+
+    line-height:1.2;
+
+    margin-bottom:25px;
+}
+
+.register-info p{
+
+    color:rgba(255,255,255,.8);
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+    max-width:550px;
+}
+
+
+/* ===================================
+          REGISTER CARD
+=================================== */
+
+.register-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    border-radius:35px;
+
+    padding:50px;
+
+    color:#fff;
+}
+
+.register-card h2{
+
+    text-align:center;
+
+    margin-bottom:35px;
+
+    font-size:2.3rem;
+}
+.success-msg{
+
+    text-align:center;
+
+    color:#4ade80;
+
+    margin-top:15px;
+
+    font-size:.95rem;
+}
+
+/* ===================================
+          FORM STYLES
+=================================== */
+
+.form-group{
+
+    margin-bottom:22px;
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    font-weight:500;
+}
+
+.form-group input{
+
+    width:100%;
+
+    padding:18px 20px;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.08);
+
+    color:#fff;
+
+    font-size:1rem;
+}
+
+.form-group input::placeholder{
+
+    color:rgba(255,255,255,.6);
+}
+
+
+/* ===================================
+          CUSTOM SELECT
+=================================== */
+
+.custom-select{
+
+    position:relative;
+}
+
+.select-selected{
+
+    width:100%;
+
+    padding:18px 20px;
+
+    border-radius:15px;
+
+    background:rgba(255,255,255,.08);
+
+    border:1px solid rgba(255,255,255,.1);
+
+    color:#fff;
+
+    cursor:pointer;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.select-options{
+
+    position:absolute;
+
+    top:110%;
+
+    left:0;
+
+    width:100%;
+
+    background:#0A2540;
+
+    border-radius:15px;
+
+    overflow:hidden;
+
+    display:none;
+
+    z-index:100;
+}
+
+.select-options.show{
+
+    display:block;
+}
+
+.select-options div{
+
+    padding:16px 20px;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.select-options div:hover{
+
+    background:#2563EB;
+}
+
+
+/* ===================================
+        PASSWORD ICON
+=================================== */
+
+.password-box{
+
+    position:relative;
+    width:100%;
+
+    position:relative;
+
+    width:100%;
+
+}
+.password-box input{
+
+    width:100%;
+
+    padding:18px 50px 18px 20px;
+
+    box-sizing:border-box;
+}
+.password-box i{
+
+    position:absolute;
+
+    top:50%;
+
+    right:20px;
+
+    transform:translateY(-50%);
+
+    color:#fff;
+
+    cursor:pointer;
+
+    z-index:10;
+}
+
+
+/* ===================================
+          ERROR MESSAGE
+=================================== */
+
+.error{
+
+    display:block;
+
+    color:#ff4d4d;
+
+    font-size:.85rem;
+
+    margin-top:8px;
+
+    padding-left:5px;
+}
+
+
+/* ===================================
+          BUTTON
+=================================== */
+
+.register-btn{
+
+    width:100%;
+
+    padding:18px;
+
+    border:none;
+
+    border-radius:50px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+}
+
+.register-btn:hover{
+
+    background:#1D4ED8;
+
+    transform:translateY(-5px);
+}
+
+
+/* ===================================
+          LOGIN LINK
+=================================== */
+
+.login-link{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:rgba(255,255,255,.8);
+}
+
+.login-link a{
+
+    color:#2563EB;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.login-link a:hover{
+
+    text-decoration:underline;
+}
+
+
+/* ===================================
+              MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .register-container{
+
+        grid-template-columns:1fr;
+
+        gap:50px;
+    }
+
+    .register-info{
+
+        text-align:center;
+    }
+
+    .register-info p{
+
+        margin:0 auto;
+    }
+}
+
+@media(max-width:768px){
+
+    .register-section{
+
+        padding:100px 15px 50px;
+    }
+
+    .register-card{
+
+        padding:35px 25px;
+    }
+
+    .register-info h1{
+
+        font-size:2.5rem;
+    }
+
+    .register-card h2{
+
+        font-size:2rem;
+    }
+}
+
+/* Fix Password Field Width */
+/* Fix Password Field Width */
+
+.password-box{
+
+    width:100%;
+}
+
+.password-box input{
+
+    width:100% !important;
+
+    max-width:100% !important;
+
+    display:block;
+
+    box-sizing:border-box;
+}
+
+/* Make all fields same width */
+
+.form-group input,
+.select-selected,
+.password-box input{
+
+    width:100%;
+
+    max-width:100%;
+
+    box-sizing:border-box;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,
+body{
+
+    width:100%;
+
+      overflow-x:hidden;
+}

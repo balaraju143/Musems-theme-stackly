@@ -1,0 +1,507 @@
+/* ===================================
+        COLLECTION HERO
+=================================== */
+
+.collections-hero{
+    position:relative;
+    min-height:70vh;
+
+    background:
+    linear-gradient(rgba(10,37,64,.75),
+    rgba(10,37,64,.75)),
+    url('https://images.unsplash.com/photo-1518998053901-5348d3961a04?w=1600')
+    center/cover;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+}
+
+.collections-content{
+    position:relative;
+    z-index:2;
+
+    color:#fff;
+}
+.collections-content h1{
+
+    margin:25px 0;
+
+    font-size:clamp(2.5rem,6vw,5rem);
+
+    line-height:1.1;
+}
+
+.collections-content p{
+    max-width:700px;
+
+    margin:auto;
+
+    color:rgba(255,255,255,.85);
+}
+
+
+/* ===================================
+      MASTERPIECE SECTION
+=================================== */
+
+.masterpiece-section{
+    background:#fff;
+    text-align: center;
+}
+
+.masterpiece-grid{
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.masterpiece-card{
+    height:450px;
+
+    perspective:1000px;
+}
+
+.card-inner{
+    width:100%;
+    height:100%;
+
+    position:relative;
+
+    transform-style:preserve-3d;
+
+    transition:transform .8s;
+}
+
+.masterpiece-card:hover .card-inner{
+    transform:rotateY(180deg);
+}
+
+.card-front,
+.card-back{
+
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    backface-visibility:hidden;
+}
+
+.card-front img{
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+}
+
+.card-back{
+
+    background:#0A2540;
+
+    color:#fff;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px;
+
+    text-align:center;
+
+    transform:rotateY(180deg);
+}
+
+.card-back h3{
+    margin-bottom:20px;
+}
+
+
+/* ===================================
+        GALLERY WALL
+=================================== */
+
+.gallery-wall{
+    background:#fff;
+    text-align: center;
+}
+
+.gallery-grid{
+
+    columns:3 280px;
+
+    column-gap:20px;
+     
+}
+
+
+.gallery-grid img{
+
+    width:100%;
+
+    height:300px;
+
+    object-fit:cover;
+
+    border-radius:25px;
+
+    margin-bottom:20px;
+
+ opacity:1;
+
+ transform:translateY(80px) scale(.9);
+    transition:all 1s cubic-bezier(.25,1,.5,1);
+}
+
+
+.gallery-grid img:hover{
+
+    transform:scale(1.05);
+
+    filter:brightness(.8);
+}
+
+/* ===================================
+      CATEGORY SECTION
+=================================== */
+
+.category-section{
+    background:#fff;
+    text-align: center;
+}
+
+.category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+}
+
+.category-card{
+
+    background:#0A2540;
+
+    color:#fff;
+
+    padding:50px 20px;
+
+    text-align:center;
+
+    border-radius:50%;
+
+    aspect-ratio:1/1;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+
+    transition:.5s;
+}
+
+.category-card:hover{
+
+    background:#2563EB;
+}
+
+.category-card i{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+    color:#D4AF37;
+}
+
+
+/* ===================================
+      VIRTUAL SECTION
+=================================== */
+
+.virtual-section{
+    background:#0A2540;
+    text-align: center;
+}
+
+.virtual-section h2{
+    color:#fff;
+}
+
+.virtual-slider{
+
+    overflow:hidden;
+}
+
+.virtual-track{
+
+    display:flex;
+
+    gap:30px;
+
+    transition:1s ease;
+}
+
+.virtual-card{
+
+    min-width:300px;
+
+    height:250px;
+
+    border-radius:30px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    display:flex;
+
+    align-items:end;
+
+    padding:30px;
+
+    color:#fff;
+
+    flex-shrink:0;
+}
+
+.virtual-card img{
+
+    position:absolute;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:1;
+}
+
+.virtual-card::before{
+
+    content:'';
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(0,0,0,.4);
+
+    z-index:2;
+}
+
+.virtual-card h3{
+
+    position:relative;
+
+    z-index:3;
+
+    font-size:2rem;
+}
+
+.virtual-card h3{
+    font-size:2rem;
+}
+
+
+/* ===================================
+          CTA SECTION
+=================================== */
+
+.collection-cta{
+
+    background:
+    linear-gradient(135deg,#2563EB,#0A2540);
+
+    text-align:center;
+
+    color:#fff;
+
+    border-radius:40px;
+
+    margin:100px 20px;
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.collection-cta::before{
+
+    content:'';
+
+    position:absolute;
+
+    width:300px;
+    height:300px;
+
+    background:rgba(255,255,255,.08);
+
+    border-radius:50%;
+
+    top:-100px;
+    right:-100px;
+}
+
+.collection-cta h2{
+    margin-bottom:20px;
+}
+
+.collection-cta p{
+
+    color:rgba(255,255,255,.85);
+
+    max-width:650px;
+
+    margin:0 auto 40px;
+}
+
+
+/* ===================================
+        ANIMATIONS
+=================================== */
+
+.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+}
+
+.collections-content h1 span{
+
+    display:inline-block;
+
+    opacity:0;
+
+    animation:letterReveal .6s forwards;
+}
+
+@keyframes letterReveal{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* ===================================
+          MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .masterpiece-grid,
+    .category-grid{
+
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .masterpiece-grid,
+    .category-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .gallery-grid{
+
+        columns:1;
+    }
+
+    .category-card{
+
+        border-radius:30px;
+
+        aspect-ratio:auto;
+
+        height:220px;
+    }
+
+    .collection-cta{
+
+        margin:60px 15px;
+    }
+}
+
+
+
+/* Hero Letter Animation */
+
+.collections-content h1 span{
+
+    display:inline-block;
+
+    opacity:0;
+
+    animation:letterReveal .6s forwards;
+}
+
+@keyframes letterReveal{
+
+    from{
+        opacity:0;
+        transform:translateY(50px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+
+/* Virtual Slider */
+
+
+
+.virtual-slider{
+
+    overflow:hidden;
+
+    position:relative;
+}
+
+.virtual-track{
+
+    display:flex;
+
+    gap:30px;
+
+    width:max-content;
+
+    animation:slideLeft 20s linear infinite;
+}
+
+@keyframes slideLeft{
+
+    0%{
+        transform:translateX(0);
+    }
+
+    100%{
+        transform:translateX(-50%);
+    }
+}

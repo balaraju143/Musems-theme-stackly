@@ -1,0 +1,961 @@
+/* ===================================
+            GLOBAL
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    overflow-x:hidden;
+}
+
+
+/* ===================================
+          MOBILE MENU
+=================================== */
+
+.menu-toggle{
+
+    display:none;
+
+    position:absolute;
+
+    top:20px;
+    left:20px;
+
+    width:55px;
+    height:55px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:#0A2540;
+
+    color:#fff;
+
+    font-size:1.3rem;
+
+    cursor:pointer;
+
+    z-index:1200;
+}
+
+
+/* ===================================
+            SIDEBAR
+=================================== */
+
+.sidebar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:280px;
+
+    height:100vh;
+
+    background:#0A2540;
+
+    padding:30px 20px;
+
+    overflow-y:auto;
+
+    z-index:1000;
+}
+
+.sidebar h2{
+
+    color:#fff;
+
+    text-align:left;
+
+    margin-top:70px;
+
+    margin-bottom:40px;
+
+    font-size:2rem;
+}
+
+
+.sidebar ul{
+
+    list-style:none;
+}
+
+.sidebar ul li{
+
+    margin-bottom:15px;
+}
+
+.sidebar ul li a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+    text-decoration:none;
+
+    color:#fff;
+
+    padding:18px 20px;
+
+    border-radius:15px;
+
+    transition:.4s;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active{
+
+    background:#2563EB;
+}
+
+.sidebar ul li a i{
+
+    font-size:1.2rem;
+}
+
+
+/* ===================================
+          MAIN CONTENT
+=================================== */
+
+.main-content{
+
+    margin-left:280px;
+
+    padding:40px;
+}
+
+
+/* ===================================
+        WELCOME CARD
+=================================== */
+
+.welcome-card{
+
+    background:
+    linear-gradient(135deg,#0A2540,#2563EB);
+
+    color:#fff;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    margin-bottom:30px;
+}
+
+.welcome-card h1{
+
+    font-size:2.5rem;
+
+    margin-bottom:10px;
+}
+
+.welcome-card p{
+
+    opacity:.9;
+}
+
+
+/* ===================================
+          STATS GRID
+=================================== */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+    margin-bottom:30px;
+}
+
+.stat-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    text-align:center;
+}
+
+.stat-card i{
+
+    font-size:2.2rem;
+
+    color:#2563EB;
+
+    margin-bottom:20px;
+}
+
+.stat-card h2{
+
+    margin-bottom:10px;
+
+    color:#0A2540;
+}
+
+
+/* ===================================
+          TABLE CARD
+=================================== */
+
+.table-card,
+.activity-card,
+.user-card{
+
+    background:#fff;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    margin-bottom:30px;
+}
+
+.table-card h2,
+.activity-card h2,
+.user-card h2{
+
+    margin-bottom:25px;
+
+    color:#0A2540;
+}
+
+
+/* ===================================
+              TABLE
+=================================== */
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+th{
+
+    background:#0A2540;
+
+    color:#fff;
+}
+
+th,td{
+
+    padding:18px;
+
+    text-align:left;
+
+    border-bottom:1px solid #eee;
+}
+
+
+/* ===================================
+        ACTIVITY LIST
+=================================== */
+
+.activity-card ul{
+
+    padding-left:20px;
+}
+
+.activity-card li{
+
+    margin-bottom:15px;
+
+    color:#555;
+}
+
+
+/* ===================================
+        USER CARD
+=================================== */
+
+.user-card p{
+
+    margin-bottom:15px;
+
+    color:#555;
+}
+
+
+/* ===================================
+            MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .menu-toggle{
+
+        display:block;
+    }
+
+    .sidebar{
+
+        transform:translateX(-100%);
+
+        transition:.4s;
+    }
+
+    .sidebar.show{
+
+        transform:translateX(0);
+    }
+
+    .main-content{
+
+        margin-left:0;
+
+        padding:100px 20px 20px;
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .welcome-card h1{
+
+        font-size:2rem;
+    }
+
+    table{
+
+        display:block;
+
+        overflow-x:auto;
+    }
+}
+
+
+
+/* ===================================
+      FEATURED EXHIBITION
+=================================== */
+
+.featured-exhibition{
+
+    background:#fff;
+
+    border-radius:30px;
+
+    padding:40px;
+
+    margin-bottom:40px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.featured-content{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    color:#2563EB;
+
+    letter-spacing:3px;
+
+    text-transform:uppercase;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    margin-bottom:20px;
+}
+
+.featured-text h2{
+
+    font-size:2.5rem;
+
+    color:#0A2540;
+
+    margin-bottom:20px;
+}
+
+.featured-text p{
+
+    color:#666;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+}
+
+.dashboard-btn{
+
+    display:inline-block;
+
+    padding:15px 35px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    text-decoration:none;
+
+    border-radius:50px;
+
+    transition:.4s;
+}
+
+.dashboard-btn:hover{
+
+    background:#0A2540;
+
+    transform:translateY(-5px);
+}
+
+.featured-image img{
+
+    width:100%;
+
+    height:400px;
+
+    object-fit:cover;
+
+    border-radius:30px;
+}
+
+
+/* ===================================
+        JOURNEY SECTION
+=================================== */
+
+.journey-section{
+
+    margin-bottom:40px;
+}
+
+.journey-section h2{
+
+    color:#0A2540;
+
+    margin-bottom:30px;
+}
+
+.journey-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.journey-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+}
+
+.journey-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.journey-card i{
+
+    font-size:3rem;
+
+    color:#D4AF37;
+
+    margin-bottom:20px;
+}
+
+.journey-card h3{
+
+    color:#0A2540;
+
+    margin-bottom:15px;
+}
+
+.journey-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+
+/* ===================================
+      RECOMMENDATION SECTION
+=================================== */
+
+.recommendation-section{
+
+    margin-bottom:40px;
+}
+
+.recommendation-section h2{
+
+    color:#0A2540;
+
+    margin-bottom:30px;
+}
+
+.recommendation-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.recommend-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+}
+
+.recommend-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.recommend-card img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+}
+
+.recommend-content{
+
+    padding:25px;
+}
+
+.recommend-content h3{
+
+    color:#0A2540;
+
+    margin-bottom:15px;
+}
+
+.recommend-content p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+
+/* ===================================
+            MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .featured-content,
+    .journey-grid,
+    .recommendation-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .featured-text{
+
+        text-align:center;
+    }
+
+    .featured-text h2{
+
+        font-size:2rem;
+    }
+}
+
+@media(max-width:768px){
+
+    .featured-exhibition,
+    .journey-card,
+    .recommend-card{
+
+        border-radius:20px;
+    }
+
+    .featured-image img{
+
+        height:280px;
+    }
+
+    .featured-text h2{
+
+        font-size:1.8rem;
+    }
+}
+
+
+
+
+/* ===================================
+        ADMIN TABLE STATUS
+=================================== */
+
+.table-card tbody tr:hover{
+
+    background:#f8fafc;
+}
+
+.table-card td:last-child{
+
+    color:#16a34a;
+
+    font-weight:600;
+}
+
+
+/* ===================================
+        STAFF SECTION
+=================================== */
+
+.recommendation-section{
+
+    margin-bottom:40px;
+}
+
+.recommendation-section h2{
+
+    color:#0A2540;
+
+    margin-bottom:30px;
+}
+
+.recommendation-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.recommend-card{
+
+    background:#fff;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+}
+
+.recommend-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.recommend-card img{
+
+    width:100%;
+
+    height:370px;
+
+    object-fit:cover;
+
+    object-position:center top;
+
+    display:block;
+}
+
+.recommend-content{
+
+    padding:25px;
+
+    text-align:center;
+}
+
+.recommend-content h3{
+
+    color:#0A2540;
+
+    margin-bottom:10px;
+}
+
+.recommend-content p{
+
+    color:#666;
+}
+
+
+/* ===================================
+    EXHIBITION MANAGEMENT CARDS
+=================================== */
+
+.journey-section{
+
+    margin-bottom:40px;
+}
+
+.journey-section h2{
+
+    color:#0A2540;
+
+    margin-bottom:30px;
+}
+
+.journey-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+}
+
+.journey-card{
+
+    background:#fff;
+
+    padding:35px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.4s;
+}
+
+.journey-card:hover{
+
+    transform:translateY(-10px);
+}
+
+.journey-card i{
+
+    font-size:3rem;
+
+    color:#2563EB;
+
+    margin-bottom:20px;
+}
+
+.journey-card h3{
+
+    color:#0A2540;
+
+    margin-bottom:15px;
+}
+
+.journey-card p{
+
+    color:#666;
+
+    line-height:1.7;
+}
+
+
+/* ===================================
+            MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .journey-grid,
+    .recommendation-grid{
+
+        grid-template-columns:1fr;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .recommend-card img{
+
+        height:220px;
+    }
+
+    .journey-card,
+    .recommend-card{
+
+        border-radius:20px;
+    }
+
+}
+
+
+/* ===================================
+      PERFORMANCE SECTION
+=================================== */
+
+.performance-section{
+
+    margin-bottom:40px;
+}
+
+.performance-section h2{
+
+    color:#0A2540;
+
+    margin-bottom:30px;
+}
+
+.performance-card{
+
+    background:#fff;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.progress-item{
+
+    margin-bottom:35px;
+}
+
+.progress-info{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+    color:#0A2540;
+}
+
+.progress-bar{
+
+    width:100%;
+
+    height:14px;
+
+    background:#e5e7eb;
+
+    border-radius:30px;
+
+    overflow:hidden;
+}
+
+.progress-fill{
+
+    height:100%;
+
+    border-radius:30px;
+
+    animation:growBar 2s ease forwards;
+}
+
+.satisfaction{
+
+    width:95%;
+
+    background:linear-gradient(90deg,#2563EB,#60A5FA);
+}
+
+.sales{
+
+    width:82%;
+
+    background:linear-gradient(90deg,#D4AF37,#FACC15);
+}
+
+.engagement{
+
+    width:88%;
+
+    background:linear-gradient(90deg,#10B981,#34D399);
+}
+
+.members{
+
+    width:76%;
+
+    background:linear-gradient(90deg,#8B5CF6,#C084FC);
+}
+
+@keyframes growBar{
+
+    from{
+
+        width:0;
+    }
+}
+
+@media(max-width:768px){
+
+    .performance-card{
+
+        padding:25px;
+    }
+}
+@media(max-width:768px){
+
+    .recommend-card img{
+
+        height: 250px;
+
+        object-fit: cover;
+
+        object-position: center;
+    }
+
+}

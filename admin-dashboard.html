@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Museum Visitor Dashboard</title>
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Dashboard CSS -->
+
+    <link rel="stylesheet"
+          href="css/dashboards.css">
+
+</head>
+
+<body>
+
+    <!-- Mobile Menu Button -->
+
+    <button class="menu-toggle">
+
+        <i class="fas fa-bars"></i>
+
+    </button>
+
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <h2>MUSEUM</h2>
+
+        <ul>
+
+            <li>
+                <a href="visitor-dashboard.html"
+                   class="active">
+
+                    <i class="fas fa-home"></i>
+
+                    Dashboard
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-ticket-alt"></i>
+
+                    My Tickets
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-calendar-check"></i>
+
+                    Bookings
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-landmark"></i>
+
+                    Exhibitions
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-book-open"></i>
+
+                    Journal
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-heart"></i>
+
+                    Favorites
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-bell"></i>
+
+                    Notifications
+
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html">
+
+                    <i class="fas fa-cog"></i>
+
+                    Settings
+
+                </a>
+            </li>
+
+            <li>
+                <a href="index.html">
+
+                    <i class="fas fa-sign-out-alt"></i>
+
+                    Logout
+
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Welcome Card -->
+
+      
+<section class="welcome-card">
+
+    <h1>
+
+        Welcome Admin,
+
+        <span id="userName">
+
+            Admin
+
+        </span>
+
+        👋
+
+    </h1>
+
+    <p id="userEmail">
+
+        admin@gmail.com
+
+    </p>
+
+</section>
+
+
+<!-- ===================================
+          ADMIN OVERVIEW
+=================================== -->
+
+<section class="stats-grid">
+
+    <div class="stat-card">
+
+        <i class="fas fa-users"></i>
+
+        <h2>12,540</h2>
+
+        <p>Total Visitors</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fas fa-ticket-alt"></i>
+
+        <h2>8,240</h2>
+
+        <p>Tickets Sold</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fas fa-landmark"></i>
+
+        <h2>35</h2>
+
+        <p>Active Exhibitions</p>
+
+    </div>
+
+    <div class="stat-card">
+
+        <i class="fas fa-dollar-sign"></i>
+
+        <h2>$42K</h2>
+
+        <p>Total Revenue</p>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+        RECENT BOOKINGS
+=================================== -->
+
+<section class="table-card">
+
+    <h2>Recent Bookings</h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Visitor</th>
+
+                <th>Exhibition</th>
+
+                <th>Date</th>
+
+                <th>Status</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>John Smith</td>
+
+                <td>Ancient Egypt</td>
+
+                <td>24 Jun 2026</td>
+
+                <td>Confirmed</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Emma Watson</td>
+
+                <td>Modern Art</td>
+
+                <td>25 Jun 2026</td>
+
+                <td>Pending</td>
+
+            </tr>
+
+            <tr>
+
+                <td>David Miller</td>
+
+                <td>Asian Heritage</td>
+
+                <td>26 Jun 2026</td>
+
+                <td>Confirmed</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+
+<!-- ===================================
+      EXHIBITION MANAGEMENT
+=================================== -->
+
+<section class="journey-section">
+
+    <h2>Exhibition Management</h2>
+
+    <div class="journey-grid">
+
+        <div class="journey-card">
+
+            <i class="fas fa-plus-circle"></i>
+
+            <h3>Add Exhibition</h3>
+
+            <p>
+
+                Create and publish new exhibitions.
+
+            </p>
+
+        </div>
+
+        <div class="journey-card">
+
+            <i class="fas fa-edit"></i>
+
+            <h3>Manage Collections</h3>
+
+            <p>
+
+                Update artworks and museum collections.
+
+            </p>
+
+        </div>
+
+        <div class="journey-card">
+
+            <i class="fas fa-chart-line"></i>
+
+            <h3>Analytics</h3>
+
+            <p>
+
+                Monitor visitor engagement and trends.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ===================================
+          STAFF SECTION
+=================================== -->
+
+<section class="recommendation-section">
+
+    <div class="section-header">
+
+        <h2>Museum Staff</h2>
+
+    </div>
+
+    <div class="recommendation-grid">
+
+        <div class="recommend-card">
+
+            <img src="images/img13.webp">
+
+            <div class="recommend-content">
+
+                <h3>Sarah Johnson</h3>
+
+                <p>Chief Curator</p>
+
+            </div>
+
+        </div>
+
+        <div class="recommend-card">
+
+            <img src="images/img12.webp">
+
+            <div class="recommend-content">
+
+                <h3>Michael Brown</h3>
+
+                <p>Exhibition Manager</p>
+
+            </div>
+
+        </div>
+
+        <div class="recommend-card">
+
+            <img src="images/clent img3.webp">
+
+            <div class="recommend-content">
+
+                <h3>Emily Davis</h3>
+
+                <p>Art Conservator</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===================================
+        MUSEUM PERFORMANCE
+=================================== -->
+
+<section class="performance-section">
+
+    <h2>Museum Performance Overview</h2>
+
+    <div class="performance-card">
+
+        <div class="progress-item">
+
+            <div class="progress-info">
+
+                <span>Visitor Satisfaction</span>
+
+                <span>95%</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill satisfaction">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-item">
+
+            <div class="progress-info">
+
+                <span>Ticket Sales Target</span>
+
+                <span>82%</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill sales">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-item">
+
+            <div class="progress-info">
+
+                <span>Exhibition Engagement</span>
+
+                <span>88%</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill engagement">
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="progress-item">
+
+            <div class="progress-info">
+
+                <span>Membership Growth</span>
+
+                <span>76%</span>
+
+            </div>
+
+            <div class="progress-bar">
+
+                <div class="progress-fill members">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ===================================
+          RECENT ACTIVITIES
+=================================== -->
+
+<section class="activity-card">
+
+    <h2>Admin Activities</h2>
+
+    <ul>
+
+        <li>✔ Added new "Ancient Greece" exhibition.</li>
+
+        <li>✔ Approved 125 online bookings.</li>
+
+        <li>✔ Updated museum event schedule.</li>
+
+        <li>✔ Published monthly museum journal.</li>
+
+        <li>✔ Added 25 new digital collections.</li>
+
+    </ul>
+
+</section>
+
+
+    <!-- Dashboard JS -->
+
+    <script src="js/dashboards.js"></script>
+
+</body>
+

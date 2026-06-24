@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Stackly Museum</title>
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="css/register.css">
+
+</head>
+
+<body>
+
+<section class="register-section">
+
+    <div class="register-container">
+
+        <!-- Left -->
+
+        <div class="register-info">
+
+            <span class="section-tag">
+                STACKLY MUSEUM
+            </span>
+
+            <h1>Join Our Museum Community</h1>
+
+            <p>
+                Create your account and unlock exclusive
+                exhibitions, premium content, ticket bookings,
+                and personalized cultural experiences.
+            </p>
+
+        </div>
+
+
+        <!-- Right -->
+
+        <div class="register-card">
+
+            <h2>Create Account</h2>
+
+            <form id="registerForm">
+
+                <!-- Name -->
+
+                <div class="form-group">
+
+                    <input type="text"
+                        id="name"
+                        placeholder="Full Name">
+
+                    <small class="error"
+                        id="nameError"></small>
+
+                </div>
+
+
+                <!-- Email -->
+
+                <div class="form-group">
+
+                    <input type="email"
+                        id="email"
+                        placeholder="Email Address">
+
+                    <small class="error"
+                        id="emailError"></small>
+
+                </div>
+
+
+                <!-- Phone -->
+
+                <div class="form-group">
+
+                    <input type="tel"
+                        id="phone"
+                        placeholder="Phone Number">
+
+                    <small class="error"
+                        id="phoneError"></small>
+
+                </div>
+
+
+                <!-- Role -->
+
+                <div class="form-group">
+
+                    
+
+                    <div class="custom-select">
+
+                        <div class="select-selected"
+                            id="selectedRole">
+
+                            Select Role
+
+                            <i class="fas fa-chevron-down"></i>
+
+                        </div>
+
+                        <div class="select-options"
+                            id="roleOptions">
+
+                            <div onclick="selectRole('visitor')">
+
+                                Museum Visitor
+
+                            </div>
+
+                            <div onclick="selectRole('admin')">
+
+                                Admin
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <input type="hidden"
+                        id="role">
+
+                    <small class="error"
+                        id="roleError"></small>
+
+                </div>
+
+
+                <!-- Password -->
+
+                <div class="form-group password-box">
+
+                    <input type="password"
+                        id="password"
+                        placeholder="Password">
+
+                    <i class="fas fa-eye"
+                        id="togglePassword"></i>
+
+                    <small class="error"
+                        id="passwordError"></small>
+
+                </div>
+
+
+                <!-- Confirm Password -->
+
+                <div class="form-group password-box">
+
+                    <input type="password"
+                        id="confirmPassword"
+                        placeholder="Confirm Password">
+
+                    <i class="fas fa-eye"
+                        id="toggleConfirm"></i>
+
+                    <small class="error"
+                        id="confirmError"></small>
+
+                </div>
+
+
+                <button type="submit"
+                    class="register-btn">
+
+                    Create Account
+
+                </button>
+
+            </form>
+
+            <p class="login-link">
+
+                Already have an account?
+
+                <a href="login.html">
+
+                    Login
+
+                </a>
+
+            </p>
+<p id="successMsg"
+   class="success-msg"></p>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/register.js"></script>
+
+</body>
+</html>

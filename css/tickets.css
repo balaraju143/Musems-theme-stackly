@@ -1,0 +1,447 @@
+/* ===================================
+        TICKETS HERO
+=================================== */
+
+.tickets-hero{
+
+    min-height:70vh;
+
+    background:
+    linear-gradient(rgba(10,37,64,.75),
+    rgba(10,37,64,.75)),
+    url('../images/musem\ img\ \(1\).webp')
+    center/cover;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    color:#fff;
+}
+
+.tickets-hero h1{
+
+    font-size:clamp(3rem,8vw,6rem);
+
+    margin:25px 0;
+}
+
+.tickets-hero p{
+
+    max-width:700px;
+
+    margin:auto;
+
+    color:rgba(255,255,255,.85);
+}
+
+
+/* ===================================
+        PRICING SECTION
+=================================== */
+
+.pricing-section{
+
+    background:#fff;
+
+    text-align:center;
+}
+
+.pricing-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+}
+
+.ticket-card{
+
+    background:#fff;
+
+    padding:50px 30px;
+
+    border-radius:30px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.5s;
+}
+
+.ticket-card:hover{
+
+    transform:scale(1.05);
+
+    background:#0A2540;
+
+    color:#fff;
+}
+
+.ticket-card h2{
+
+    color:#2563EB;
+
+    margin:20px 0;
+}
+
+.ticket-card ul{
+
+    margin:30px 0;
+}
+
+.ticket-card ul li{
+
+    margin-bottom:15px;
+}
+
+.featured{
+
+    background:#2563EB;
+
+    color:#fff;
+
+    transform:translateY(-20px);
+}
+
+
+/* ===================================
+        BENEFITS SECTION
+=================================== */
+
+.benefits-section{
+
+    background:#F8FAFC;
+
+    text-align:center;
+}
+
+.benefits-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+}
+
+.benefit-card{
+
+    width:220px;
+
+    height:220px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#0A2540;
+
+    color:#fff;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.5s;
+}
+
+.benefit-card:hover{
+
+    transform:rotate(360deg);
+
+    background:#2563EB;
+}
+
+.benefit-card i{
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+    color:#D4AF37;
+}
+
+
+/* ===================================
+        STEPS SECTION
+=================================== */
+
+.steps-section{
+
+    background:#fff;
+
+    text-align:center;
+}
+
+.steps-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:30px;
+}
+.step-box{
+
+    background:#F8FAFC;
+
+    padding:40px 20px;
+
+    border-radius:30px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    transition:.5s ease;
+
+    cursor:pointer;
+}
+
+.step-box:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:0 20px 40px rgba(37,99,235,.2);
+
+    background:#0A2540;
+
+    color:#fff;
+}
+
+.step-box:hover h3{
+
+    color:#fff;
+}
+
+.step-box span{
+
+    width:70px;
+
+    height:70px;
+
+    background:#2563EB;
+
+    color:#fff;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin:0 auto 25px;
+
+    font-size:1.5rem;
+
+    font-weight:700;
+
+    transition:.5s;
+}
+
+.step-box:hover span{
+
+    transform:rotate(360deg) scale(1.1);
+
+    background:#D4AF37;
+}
+
+
+/* ===================================
+      TESTIMONIAL SECTION
+=================================== */
+
+.ticket-testimonials{
+
+    background:#0A2540;
+
+    color:#fff;
+
+    text-align:center;
+    padding:80px 20px;
+
+    margin-bottom:0;
+}
+
+.testimonial{
+
+    display:none;
+}
+
+.testimonial.active{
+
+    display:block;
+
+    animation:fadeIn 1s ease;
+}
+
+.testimonial h3{
+
+    max-width:800px;
+
+    margin:auto;
+
+    font-size:clamp(2rem,4vw,3rem);
+}
+
+.testimonial span{
+
+    display:block;
+
+    margin-top:25px;
+
+    color:#D4AF37;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+    }
+}
+
+
+/* ===================================
+            CTA SECTION
+=================================== */
+
+.booking-cta{
+
+    background:
+    linear-gradient(135deg,#2563EB,#0A2540);
+
+    color:#fff;
+
+    text-align:center;
+
+    border-radius:40px;
+
+    margin:100px 20px;
+   padding:80px 20px;
+
+    padding:100px 40px;
+}
+
+.booking-cta h2{
+
+    margin-bottom:25px;
+}
+
+.booking-cta p{
+
+    color:rgba(255,255,255,.85);
+
+    max-width:650px;
+
+    margin:0 auto 40px;
+}
+
+.booking-cta .btn{
+
+    animation:pulseBtn 2s infinite;
+}
+
+@keyframes pulseBtn{
+
+    0%,100%{
+
+        transform:scale(1);
+    }
+
+    50%{
+
+        transform:scale(1.08);
+    }
+}
+
+
+/* ===================================
+          REVEAL ANIMATION
+=================================== */
+
+.ticket-card,
+.benefit-card,
+.step-box,
+.booking-cta{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+    transition:1s ease;
+}
+
+.ticket-card.show,
+.benefit-card.show,
+.step-box.show,
+.booking-cta.show{
+
+    opacity:1;
+
+    transform:translateY(0);
+}
+
+
+/* ===================================
+            MOBILE
+=================================== */
+
+@media(max-width:992px){
+
+    .pricing-grid,
+    .benefits-grid,
+    .steps-grid{
+
+        grid-template-columns:1fr 1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .pricing-grid,
+    .benefits-grid,
+    .steps-grid{
+
+        grid-template-columns:1fr;
+    }
+
+    .benefit-card{
+
+        width:200px;
+
+        height:200px;
+    }
+
+    .featured{
+
+        transform:none;
+    }
+
+    .booking-cta{
+
+        margin:60px 15px;
+
+        padding:70px 25px;
+    }
+}
