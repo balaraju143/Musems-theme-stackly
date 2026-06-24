@@ -616,6 +616,64 @@
     }
 }
 
+
+@media(max-width:768px){
+
+    .masterpiece-content{
+
+        text-align:center;
+    }
+
+    .highlight-list{
+
+        display:grid;
+
+        grid-template-columns:1fr;
+
+        gap:20px;
+    }
+
+    .highlight-item{
+
+        background:linear-gradient(135deg,#ffffff,#F8FAFC);
+
+        border:2px solid rgba(37,99,235,.1);
+
+        padding:30px 20px;
+
+        border-radius:25px;
+
+        box-shadow:0 10px 30px rgba(0,0,0,.05);
+    }
+
+    .highlight-item h4{
+
+        color:#2563EB;
+
+        font-size:2.2rem;
+
+        margin-bottom:15px;
+    }
+
+    .highlight-item span{
+
+        color:#475569;
+
+        font-weight:500;
+    }
+
+    .masterpiece-content .btn{
+
+        display:block;
+
+        width:250px;
+
+        margin:40px auto 0;
+    }
+
+}
+
+
 /* ===================================
         COLLECTIONS SECTION
 =================================== */
