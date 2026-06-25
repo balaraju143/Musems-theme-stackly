@@ -28,6 +28,9 @@
     font-size:clamp(3rem,8vw,6rem);
 
     margin:25px 0;
+    
+    line-height:1.1;
+
 }
 
 .tickets-hero p{

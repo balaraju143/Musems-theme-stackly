@@ -1,7 +1,6 @@
 /* ===================================
       COUNTER ANIMATION
 =================================== */
-
 const counters = document.querySelectorAll('.counter');
 
 const counterObserver = new IntersectionObserver((entries) => {
@@ -11,35 +10,40 @@ const counterObserver = new IntersectionObserver((entries) => {
         if (entry.isIntersecting) {
 
             const counter = entry.target;
+
             const target = +counter.getAttribute('data-target');
+
+            const duration = 2000; // 2 seconds
+
+            const incrementTime = 20;
+
+            const totalSteps = duration / incrementTime;
+
+            const increment = target / totalSteps;
 
             let current = 0;
 
             const updateCounter = () => {
 
-                const increment = Math.ceil(target / 100);
+                current += increment;
 
                 if (current < target) {
 
-                    current += increment;
+                    counter.innerText = Math.floor(current);
 
-                    if (current > target) {
-                        current = target;
-                    }
-
-                    counter.innerText = current;
-
-                    setTimeout(updateCounter, 20);
+                    setTimeout(updateCounter, incrementTime);
 
                 } else {
 
                     counter.innerText = target + "+";
                 }
+
             };
 
             updateCounter();
 
             counterObserver.unobserve(counter);
+
         }
 
     });
@@ -49,8 +53,12 @@ const counterObserver = new IntersectionObserver((entries) => {
 });
 
 counters.forEach(counter => {
+
     counterObserver.observe(counter);
+
 });
+
+
 /* ===================================
       TEAM CARD HOVER EFFECT
 =================================== */
@@ -79,5 +87,32 @@ teamCards.forEach(card => {
 
         card.style.transform = '';
     });
+
+});
+
+
+
+const timelineItems =
+document.querySelectorAll('.timeline-item');
+
+const timelineObserver =
+new IntersectionObserver((entries) => {
+
+    entries.forEach(entry => {
+
+        if(entry.isIntersecting){
+
+            entry.target.classList.add('show');
+        }
+
+    });
+
+}, {
+    threshold:0.3
+});
+
+timelineItems.forEach(item => {
+
+    timelineObserver.observe(item);
 
 });

@@ -28,6 +28,7 @@
     font-size:clamp(3rem,8vw,6rem);
 
     margin:25px 0;
+     line-height:1.1;
 }
 
 .journal-hero p{
@@ -81,6 +82,7 @@
     margin:25px 0;
 
     font-size:clamp(2rem,5vw,4rem);
+     line-height:1.1;
 }
 
 .story-content p{
@@ -425,4 +427,12 @@
     font-size:.95rem;
 
     text-align:center;
+}
+
+
+.article-content h3,
+.newsletter-box h2,
+.timeline-box h3{
+
+    line-height:1.2;
 }
